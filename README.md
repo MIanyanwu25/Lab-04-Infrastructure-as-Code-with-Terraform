@@ -1,11 +1,5 @@
 # Lab 04: Infrastructure as Code with Terraform
-
-**Author:** Jhante Charles
-**Estimated Time:** 45 minutes
-**Difficulty:** Intermediate
-**Cloud Platform:** Microsoft Azure
-**Tooling:** Terraform, Azure Cloud Shell (no local installation required)
-**Walkthrough Video:** [Watch the Loom walkthrough](INSERT_LOOM_LINK)
+**Walkthrough Video:** [Watch the Loom walkthrough] https://www.loom.com/share/ceff895ea4e244c0ac8733dafff9f28f
 
 ---
 
@@ -27,6 +21,7 @@ This is Infrastructure as Code (IaC), and it is how Azure environments are manag
 - Destroying everything with `terraform destroy` and confirming cleanup
 
 ## Architecture
+<img width="1266" height="1062" alt="image" src="https://github.com/user-attachments/assets/993b9139-5288-4867-9c0d-09110f042e0d" />
 
 ```
 ┌──────────────────────────────────────────────────────┐
@@ -237,23 +232,8 @@ Next time I would configure **remote state** before writing any resources, using
 ├── README.md
 ├── main.tf
 ├── .gitignore
-├── Lab04-Terraform-SOP.docx
-└── screenshots/
-    └── (add your lab screenshots here)
 ```
 
-### Recommended `.gitignore`
-
-State files and provider downloads should stay out of version control. State can contain details about your environment that don't belong in a public repository.
-
-```
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.tfvars
-```
-
-The `.terraform.lock.hcl` file is the exception. It locks the provider version and is meant to be committed.
 
 ## About This Series
 
@@ -263,4 +243,3 @@ Feedback is welcome. If you spot something I should be doing better, open an iss
 
 ---
 
-*Lab 04 | Infrastructure as Code with Terraform | Author: Jhante Charles*
